@@ -35,6 +35,11 @@
   </thead>
   <tbody>
     <tr>
+      <td><a href="https://github.com/Abhaytiwari321/mapp-financial-website"><strong>MAPP Financial Solutions</strong></a> <sub>client project</sub></td>
+      <td>Live website for a wealth and business advisory firm, with a lead-capture form — <a href="https://prabhat-website.vercel.app">live site</a></td>
+      <td>Next.js, TypeScript, Tailwind CSS, MongoDB</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/Abhaytiwari321/placemux_lms"><strong>PlaceMux LMS</strong></a></td>
       <td>Role-based learning management system with admin, instructor and student dashboards</td>
       <td>MERN, Cloudinary, React 19</td>
@@ -55,12 +60,12 @@
       <td>MERN, JWT, MongoDB</td>
     </tr>
     <tr>
-      <td><strong>Flowlog</strong> <sub>team project</sub></td>
+      <td><a href="https://github.com/Abhaytiwari321/Flowlog"><strong>Flowlog</strong></a> <sub>team project</sub></td>
       <td>Team productivity tool for client projects, daily work logs and multi-user task tracking</td>
       <td>Next.js, Supabase, PostgreSQL</td>
     </tr>
     <tr>
-      <td><strong>TechHaven</strong> <sub>team project</sub></td>
+      <td><a href="https://github.com/Abhaytiwari321/techhaven-ecommerce"><strong>TechHaven</strong></a> <sub>team project</sub></td>
       <td>E-commerce storefront with product filtering, search, cart and order placement</td>
       <td>React, Supabase, PostgreSQL</td>
     </tr>
